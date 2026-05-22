@@ -1,0 +1,152 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="C. Munoz | Software Developer"
+  description="Software developer portfolio with projects, skills, and contact details."
+>
+  <main class="page">
+    <section class="hero container" id="top">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Software Developer | Product Engineer</p>
+          <h1>
+            Camilo Munoz
+            <span>Building digital products with speed, clarity, and innovation.</span>
+          </h1>
+          <p class="lead">
+            I design and build modern web platforms with Astro, TypeScript, and Node.js,
+            transforming ideas into reliable software that scales with real business growth.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="button primary">Explore Work</a>
+            <a href="#contact" class="button secondary">Start a Conversation</a>
+          </div>
+          <div class="metrics-grid" aria-label="Key metrics">
+            <article class="metric">
+              <p class="metric-value">5+</p>
+              <p class="metric-label">Years Building</p>
+            </article>
+            <article class="metric">
+              <p class="metric-value">20+</p>
+              <p class="metric-label">Delivered Projects</p>
+            </article>
+            <article class="metric">
+              <p class="metric-value">99.9%</p>
+              <p class="metric-label">API Uptime Target</p>
+            </article>
+          </div>
+        </div>
+
+        <figure class="hero-illustration">
+          <img
+            src="/developer-illustration.svg"
+            alt="Illustration of a software developer working with code dashboards"
+            loading="eager"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section split" id="about">
+      <div>
+        <h2>About</h2>
+        <p>
+          I am focused on creating high-impact software experiences, from polished user
+          interfaces to robust backend services. My work blends engineering discipline,
+          product thinking, and modern architecture patterns.
+        </p>
+      </div>
+      <div class="focus-panel">
+        <h3>Current Focus</h3>
+        <ul>
+          <li>Composable frontends with Astro and component-driven design</li>
+          <li>Cloud-ready APIs with observability and performance baselines</li>
+          <li>Automation pipelines for faster and safer releases</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container section" id="skills">
+      <h2>Tech Stack</h2>
+      <ul class="tag-list">
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>Node.js</li>
+        <li>Astro</li>
+        <li>React</li>
+        <li>Next.js</li>
+        <li>PostgreSQL</li>
+        <li>REST APIs</li>
+        <li>Docker</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <section class="container section" id="projects">
+      <h2>Featured Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">B2B Platform</p>
+          <h3>Inventory Intelligence Hub</h3>
+          <p>
+            Full-stack control center for inventory operations with forecasting modules,
+            role-based access, and real-time KPI analytics.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-tag">Backend Architecture</p>
+          <h3>Smart Booking Engine</h3>
+          <p>
+            High-throughput API for reservation workflows integrating payments,
+            availability synchronization, and event-driven notifications.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-tag">Consumer App</p>
+          <h3>Personal Finance AI Tracker</h3>
+          <p>
+            Financial planning experience with smart categorization, progress insights,
+            and monthly recommendations for healthier budgeting habits.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" id="experience">
+      <h2>Experience Snapshot</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="time">2024 - Present</p>
+          <h3>Senior Software Developer</h3>
+          <p>
+            Leading development of client-facing web products and platform APIs,
+            improving delivery cadence and reliability metrics.
+          </p>
+        </article>
+        <article class="timeline-item">
+          <p class="time">2021 - 2024</p>
+          <h3>Full-Stack Engineer</h3>
+          <p>
+            Built and scaled multiple SaaS modules, reducing response times and
+            enabling rapid product experimentation.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section contact" id="contact">
+      <h2>Contact</h2>
+      <p>
+        Interested in collaborating on digital products, platform engineering, or
+        modernization efforts.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:cmunoz.dev@example.com">cmunoz.dev@example.com</a>
+        <a href="https://linkedin.com/in/cmunoz" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/cmunoz" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

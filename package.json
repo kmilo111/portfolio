@@ -1,0 +1,23 @@
+{
+  "name": "cmunoz-portfolio",
+  "version": "1.0.0",
+  "description": "Software developer portfolio built with Astro",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "keywords": [
+    "astro",
+    "portfolio",
+    "software-developer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "astro": "^5.8.1"
+  }
+}
